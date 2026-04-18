@@ -45,3 +45,9 @@ adding elements on the basis of some condition
 {price >= 10000 ? <p>Discount: 5%</p>: null}
 
 {price >= 10000 && <p>Discount: 5%</p>}
+
+
+State in React
+
+the react is a build in react object that is used to contain data or info about the componet.
+a component's state can change over time;whenever it changes,the component re-renders.
