@@ -2,6 +2,7 @@ import "./App.css";
 // import Title from "./Title.jsx";
 import Product from "./Product.jsx";
 import ProductTab from "./ProductTab.jsx";
+import Button from "./Button.jsx";
 // import MsgBox from "./MsgBox.jsx";
 
 // function Description() {
@@ -27,8 +28,7 @@ function App() {
       {/* <MsgBox userName="shradha" textColor="yellow" />
       <MsgBox userName="apnacollege" textColor="blue" />
       <MsgBox userName="aman" textColor="green" /> */}
-      <h2>Blockbuster Deals | Shop Now</h2>
-      <ProductTab />
+    <Button />
     </>
   );
 }
